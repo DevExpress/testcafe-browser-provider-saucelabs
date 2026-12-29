@@ -17,6 +17,10 @@ env:
 jobs:  
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      statuses: write
     environment: test-server
     steps:
       - uses: actions/github-script@v6
